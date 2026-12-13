@@ -5,7 +5,11 @@ This repository contains Python implementations and numerical experiments for th
 
 The Python file `Scalar_PadeIter_Sectior.py` implements the scalar Padé iterations for computing the $p$-sector function. It also generates an $n\times n$ grid of equally spaced complex numbers in a specified square region of the complex plane. Each grid point is used as an initial value for the numerical experiments.For these initial values, the basins of attraction and the common convergence region 
 
-$$\mathbb{L}_{p}^{({Pade})}=\{z\in\mathbb{C}: |1-z^p|<1\}$$
+$$
+\mathbb{L}_{p}^{({Pade})}
+=
+\{z\in\mathbb{C}: |1-z^p|<1\}
+$$
 
 are computed and visualized. 
 
